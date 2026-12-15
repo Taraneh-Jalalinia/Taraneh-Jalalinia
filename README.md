@@ -3,7 +3,6 @@
 **Backend Engineer** (Python · FastAPI · PostgreSQL) with 3+ years of production experience. I was the sole architect of a healthcare SaaS backend (70+ table database, RAG pipelines, Azure and Docker) and led a team of 4 backend developers. Earlier I worked as a business analyst and QA engineer on enterprise projects, so I care about clear requirements as much as clean code.
 
 Based in Iran · open to relocation.
-(Some work projects are under a separate work account due to company policy.)
 ---
 
 ## Tech stack
